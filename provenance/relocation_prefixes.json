@@ -1,0 +1,27 @@
+{
+  "H:/TandemDA_ThreeBranch_4Fold": "project_root",
+  "H:/data/RTMA": "rtma_root",
+  "C:/Users/mingx/Documents/ChatGPT/AI资料同化": "workspace_assets",
+  "H:/Single15_SNOTEL_20261025/全年评价_20261025_v1": "snotel_evaluation_assets",
+  "H:/Single15_NoSmooth_Evaluation_20261027_v1": "nosmooth_evaluation_assets",
+  "H:/TandemDA_FigureRevision_20261025_v1": {
+    "key": "figure_inputs",
+    "suffix": "TandemDA_FigureRevision_20261025_v1"
+  },
+  "H:/TandemDA_ExperimentDesign_Fig1Ticks_20261026_v1": {
+    "key": "figure_inputs",
+    "suffix": "TandemDA_ExperimentDesign_Fig1Ticks_20261026_v1"
+  },
+  "H:/TandemDA_Figure3_FontMatch_20261027_v1": {
+    "key": "figure_inputs",
+    "suffix": "TandemDA_Figure3_FontMatch_20261027_v1"
+  },
+  "H:/TandemDA_FigureLabels_20261026_v1": {
+    "key": "figure_inputs",
+    "suffix": "TandemDA_FigureLabels_20261026_v1"
+  },
+  "H:/TandemDA_Figures4to10_FontCaptions_20261027_v1": {
+    "key": "figure_inputs",
+    "suffix": "TandemDA_Figures4to10_FontCaptions_20261027_v1"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "scope": "Existing primary-method, input-coverage and frozen Single15 SNOTEL paired comparisons; no estimates recomputed.",
+  "primary_comparisons": {
+    "replicates": 2000,
+    "block_days": 7,
+    "blocks": "circular calendar-date blocks",
+    "pairing": "same sampled date weights across compared methods",
+    "interval_quantiles": [
+      0.025,
+      0.975
+    ],
+    "score_order": "pool weighted valid records, score each frozen neural seed and input subset, then equally average scores",
+    "oi": "one deterministic score for each input subset",
+    "multiple_comparison_adjustment": false,
+    "random_seed": 2026101409
+  },
+  "terrain_multisource": {
+    "fixed_sources_by_relief_m": {
+      "[0,100)": [
+        "USW00023258",
+        "USW00023061",
+        "USW00023110",
+        "USW00000174",
+        "USW00023129",
+        "USW00023232",
+        "USW00023206",
+        "USW00023208"
+      ],
+      "[100,600)": [
+        "USW00000446",
+        "USI0000K74V",
+        "USW00024029",
+        "USW00023050",
+        "USW00023183",
+        "USW00000119",
+        "USW00023162",
+        "USW00023169"
+      ],
+      "[600,infinity)": [
+        "USW00024021",
+        "USI0000KJTC",
+        "USW00024119",
+        "USW00000160",
+        "USW00000452",
+        "USW00023066",
+        "USW00003195",
+        "USW00004135"
+      ]
+    },
+    "preselected_count": 24,
+    "supported_count": 23,
+    "source_without_eligible_pairs": "USW00023208",
+    "matching_tie_order": [
+      "low_barrier_receptor_flat_grid_index",
+      "high_barrier_receptor_flat_grid_index"
+    ],
+    "bootstrap_seed": 20261014,
+    "random_number_order": [
+      "time_blocks",
+      "source_counts"
+    ],
+    "time_replicates": 5000,
+    "source_replicates": 5000,
+    "bootstrap_source_population_count": 24,
+    "time_selection": {
+      "period_utc": [
+        "2025-07",
+        "2026-06"
+      ],
+      "utc_hours": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "first_anchor_day": 8,
+      "second_anchor_day": 23,
+      "minimum_separation_days": 7,
+      "tie_rule": "earlier UTC time",
+      "same_per_stratum_rule_as": "figure7.time_selection",
+      "preselected_times_per_source": 96
+    }
+  },
+  "scope_note": "Figure 6 and Figure 7 retain their own resampling definitions and counts in captions/methods; primary seed is not asserted to apply to every figure."
+}

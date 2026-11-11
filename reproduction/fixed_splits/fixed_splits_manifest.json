@@ -1,0 +1,403 @@
+{
+  "package_scope": "Frozen station roles and deterministic sampling for the reset v1.0.3 manuscript; local staging only.",
+  "release": {
+    "name": "reset_training_v1",
+    "revision": "v1.0.3",
+    "code_sha256": "f064bc51dadf9bd2b2213a78bc2da3f7896b2b847bb34d1af08889592c8f77f2"
+  },
+  "seeds": {
+    "ghcnh_role_selection": 20261007,
+    "ghcnh_time_partition_and_coverage": 20260819,
+    "snotel_role_assignment": 20260921,
+    "neural_network_seeds": [
+      2026,
+      2027,
+      2028
+    ]
+  },
+  "ghcnh": {
+    "candidate_input": 447,
+    "permanent_holdout": 112,
+    "unique": 559
+  },
+  "time_splits": {
+    "train": {
+      "n_times": 2922,
+      "first_utc": "2023010112",
+      "last_utc": "2024123118",
+      "available_station_times": 1503838,
+      "available_candidate_station_times": 1200149,
+      "available_holdout_station_times": 303689,
+      "stations_with_any_availability": 559
+    },
+    "val": {
+      "n_times": 724,
+      "first_utc": "2025010100",
+      "last_utc": "2025063018",
+      "available_station_times": 370673,
+      "available_candidate_station_times": 296010,
+      "available_holdout_station_times": 74663,
+      "stations_with_any_availability": 548
+    },
+    "test": {
+      "n_times": 1460,
+      "first_utc": "2025070100",
+      "last_utc": "2026063018",
+      "available_station_times": 660418,
+      "available_candidate_station_times": 524128,
+      "available_holdout_station_times": 136290,
+      "stations_with_any_availability": 549
+    }
+  },
+  "snotel": {
+    "seed": 20260921,
+    "input_stations": 528,
+    "holdout_stations": 226,
+    "holdout_station_times": 327884
+  },
+  "checks": {
+    "validation_partition_hashes_match_original_cache": 724,
+    "snotel_all_roles_reproduced": 754,
+    "snotel_current_npz_matches_original_frozen_npz": true,
+    "ghcnh_static_roles": {
+      "candidate_input": 447,
+      "permanent_holdout": 112,
+      "unique": 559
+    },
+    "ghcnh_time_availability": {
+      "train": {
+        "n_times": 2922,
+        "first_utc": "2023010112",
+        "last_utc": "2024123118",
+        "available_station_times": 1503838,
+        "available_candidate_station_times": 1200149,
+        "available_holdout_station_times": 303689,
+        "stations_with_any_availability": 559
+      },
+      "val": {
+        "n_times": 724,
+        "first_utc": "2025010100",
+        "last_utc": "2025063018",
+        "available_station_times": 370673,
+        "available_candidate_station_times": 296010,
+        "available_holdout_station_times": 74663,
+        "stations_with_any_availability": 548
+      },
+      "test": {
+        "n_times": 1460,
+        "first_utc": "2025070100",
+        "last_utc": "2026063018",
+        "available_station_times": 660418,
+        "available_candidate_station_times": 524128,
+        "available_holdout_station_times": 136290,
+        "stations_with_any_availability": 549
+      }
+    },
+    "snotel": {
+      "seed": 20260921,
+      "input_stations": 528,
+      "holdout_stations": 226,
+      "holdout_station_times": 327884
+    },
+    "training_source_bytes_match_original_freeze": 2922,
+    "training_availability_matches_frozen_metadata": 559,
+    "training_coverage_pair_counts": {
+      "0.0": 1169,
+      "0.25": 2630,
+      "0.5": 2630,
+      "0.75": 2630,
+      "1.0": 2629
+    },
+    "direct_dl_uses_identical_sampling_functions": true,
+    "test_input_subset_hashes_and_counts_match_archived_figure9": 23360,
+    "ghcnh_metadata_only_role_replay_byte_identical": "e427d77fbd98071c86655aac67dd9ab7ad5d3a36b2770a17a25ff9a50cb611e4",
+    "ghcnh_metadata_only_id_lists_byte_identical": 3,
+    "availability_npz_has_only_boolean_and_identity_arrays": 4,
+    "documented_cli_replays_pass": 3,
+    "snotel_cli_replay_pass": true
+  },
+  "coverage": {
+    "denominator": "approximately 70% of currently valid candidate stations, selected by station_partition(time, realization=0)",
+    "fractions": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "replicates_below_full": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "full_replicate": 0,
+    "nested_within": "same UTC time, realization and replicate",
+    "training_realizations": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "files": [
+    {
+      "path": "splits/ghcnh_station_roles.csv",
+      "bytes": 77482,
+      "sha256": "e427d77fbd98071c86655aac67dd9ab7ad5d3a36b2770a17a25ff9a50cb611e4",
+      "source_project_relative": "reset_training_v1/protocol/stations/station_roles.csv",
+      "source_sha256": "e427d77fbd98071c86655aac67dd9ab7ad5d3a36b2770a17a25ff9a50cb611e4",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "splits/ghcnh_permanent_holdout_ids.txt",
+      "bytes": 1456,
+      "sha256": "46c72d97d5ba8e978ed6019da2ee3d496dce51c5713e93fd5f3f7fe3b2dc9577",
+      "source_project_relative": "reset_training_v1/protocol/stations/permanent_holdout_ids.txt",
+      "source_sha256": "46c72d97d5ba8e978ed6019da2ee3d496dce51c5713e93fd5f3f7fe3b2dc9577",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "splits/ghcnh_candidate_input_ids.txt",
+      "bytes": 5811,
+      "sha256": "b4f4adc93f4c8bb71d52e9674c007c3f80a772d3f1a8b05177c6d26bd1151c49",
+      "source_project_relative": "reset_training_v1/protocol/stations/development_ids.txt",
+      "source_sha256": "b4f4adc93f4c8bb71d52e9674c007c3f80a772d3f1a8b05177c6d26bd1151c49",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "splits/ghcnh_catalog_holdout_guard_ids.txt",
+      "bytes": 1560,
+      "sha256": "6d934f234e8db29cfdcee60d47784fb89f2ba66ef06b370e7bf53907b6fa7106",
+      "source_project_relative": "reset_training_v1/protocol/stations/all_catalog_holdout_guard_ids.txt",
+      "source_sha256": "6d934f234e8db29cfdcee60d47784fb89f2ba66ef06b370e7bf53907b6fa7106",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "metadata/ghcnh_training_universe.csv",
+      "bytes": 48557,
+      "sha256": "c6ebbf704812c8b88a32d9af670af8a4a5aca73234136e7012eacca19a1e995a",
+      "source_project_relative": "reset_training_v1/protocol/inputs/ghcnh_training_universe.csv",
+      "source_sha256": "c6ebbf704812c8b88a32d9af670af8a4a5aca73234136e7012eacca19a1e995a",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "metadata/ghcnh_regional_catalog.csv",
+      "bytes": 93510,
+      "sha256": "885156f8b8cb29a3add95ed7ef413f920a1245a7be5732cb5617e99bc8f653be",
+      "source_project_relative": "reset_training_v1/protocol/inputs/ghcnh_regional_catalog.csv",
+      "source_sha256": "885156f8b8cb29a3add95ed7ef413f920a1245a7be5732cb5617e99bc8f653be",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "splits/snotel_station_roles.csv",
+      "bytes": 331070,
+      "sha256": "9ad368af2b7f51a76f317aa857b9dec35d7b561bf518a519aced12d5327b0073",
+      "source_project_relative": "reset_training_v1/protocol/inputs/snotel_frozen_legacy_roles.csv",
+      "source_sha256": "9ad368af2b7f51a76f317aa857b9dec35d7b561bf518a519aced12d5327b0073",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "algorithms/partition_rules.py",
+      "bytes": 1524,
+      "sha256": "89279b99426d798c65d6199e6fb6e46e703803f6f862c132048ee2dc7e02b8e3",
+      "source_project_relative": "reset_training_v1/tandem_reset/features.py",
+      "source_sha256": "0f00888e46596f54e8b44d1aa17b79e3f9e3d8966adca9dc1c8d24973a1ba3bd",
+      "transformation": "Exact four function bodies; retain DATA_SEED/FRACTIONS; remove unused dependencies.",
+      "source_line_ranges": [
+        [
+          12,
+          14
+        ],
+        [
+          17,
+          22
+        ],
+        [
+          25,
+          30
+        ],
+        [
+          33,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "algorithms/rebuild_ghcnh_roles.py",
+      "bytes": 11534,
+      "sha256": "5f11413be14c4cd54c3086d938a3b68bb08017044a87e0cd2d8b25fe41376663",
+      "source_project_relative": "reset_training_v1/protocol/freeze_stations.py",
+      "source_sha256": "87067010dba21df9179c406ae641656e02288a23d6c2882000cb07a2dc2842a0",
+      "transformation": "Copy through the selection/balance outputs, before cross-network audit; parameterize output; metadata-relative inputs.",
+      "source_line_ranges": [
+        [
+          1,
+          189
+        ]
+      ]
+    },
+    {
+      "path": "splits/ghcnh_available_train.npz",
+      "bytes": 82170,
+      "sha256": "78223d8ea901526598b33da957b6600e73a357f4abcd6816f8108dc9d62177ce",
+      "source_project_relative": "runs/threebranch4_run01/stage2_rational_product_9ch/station_contract/manifest_stage2_station_contract_train.csv",
+      "source_sha256": "9ee94ff9075a76661f147ffd063d7e045afd507e2c0acd906f565406e098672b",
+      "transformation": "Boolean finite-observation-and-coordinate availability per frozen station and UTC time; all observation values discarded.",
+      "source_samples_index": "metadata/ghcnh_source_checksums.csv",
+      "arrays": {
+        "valid_time": [
+          2922
+        ],
+        "station_id": [
+          559
+        ],
+        "available": [
+          2922,
+          559
+        ],
+        "candidate_mask": [
+          559
+        ],
+        "permanent_holdout_mask": [
+          559
+        ]
+      }
+    },
+    {
+      "path": "splits/ghcnh_available_val.npz",
+      "bytes": 24753,
+      "sha256": "1bde1c006b75e3b8694546ed100ccc2dfe5c963a7045750e8925ec3c54a2a9e5",
+      "source_project_relative": "runs/threebranch4_run01/stage2_rational_product_9ch/station_contract/manifest_stage2_station_contract_val.csv",
+      "source_sha256": "e43fcf9651adbdaa52dd938088833b955d778fbd07a74a32077dd54cbc50479d",
+      "transformation": "Boolean finite-observation-and-coordinate availability per frozen station and UTC time; all observation values discarded.",
+      "source_samples_index": "metadata/ghcnh_source_checksums.csv",
+      "arrays": {
+        "valid_time": [
+          724
+        ],
+        "station_id": [
+          559
+        ],
+        "available": [
+          724,
+          559
+        ],
+        "candidate_mask": [
+          559
+        ],
+        "permanent_holdout_mask": [
+          559
+        ]
+      }
+    },
+    {
+      "path": "splits/ghcnh_validation_partition_hashes.csv",
+      "bytes": 55777,
+      "sha256": "51dbf8b735a7a95a32aeff36d88538766fb4614ad1cfd43da2ddf732445dfa3b",
+      "source_project_relative": "reset_runs/grs_reset_parallel_20261007_v103/cache/raw_val.csv",
+      "source_sha256": "8d877e2de9fd2942e403147b6b5c5a7c10c26ac9ad5b5c0f5deca1359cdb76d8",
+      "transformation": "Keep valid_time and original partition_sha256 only; remove sample/background file paths."
+    },
+    {
+      "path": "splits/ghcnh_available_test.npz",
+      "bytes": 47712,
+      "sha256": "474cb0249af5d6d7cac720cf317d85ad9b16cd32d4cf7031005cc550ccc3fd5b",
+      "source_project_relative": "runs/threebranch4_run01/stage2_rational_product_9ch/station_contract/manifest_stage2_station_contract_test.csv",
+      "source_sha256": "dc4a8f6ef54c2aef6fa03a0081f7b87dd5f0f5f08bc76659187a4f5e63d184f4",
+      "transformation": "Boolean finite-observation-and-coordinate availability per frozen station and UTC time; all observation values discarded.",
+      "source_samples_index": "metadata/ghcnh_source_checksums.csv",
+      "arrays": {
+        "valid_time": [
+          1460
+        ],
+        "station_id": [
+          559
+        ],
+        "available": [
+          1460,
+          559
+        ],
+        "candidate_mask": [
+          559
+        ],
+        "permanent_holdout_mask": [
+          559
+        ]
+      }
+    },
+    {
+      "path": "metadata/ghcnh_source_checksums.csv",
+      "bytes": 1032956,
+      "sha256": "c1b31d46232770b85b2feb3cbe72b84dd1b72e46c0f874b8f17dd4e73faea650",
+      "transformation": "SHA256 inventory of 5106 original station-contract NPZ sources; project-relative paths only."
+    },
+    {
+      "path": "splits/snotel_available_test.npz",
+      "bytes": 18371,
+      "sha256": "d971ab286331f241e2b59260f93f253d5db252cdd9a7fa2e86818a92fb0d8c19",
+      "source_project_relative": "runs/threebranch4_run01/paper_analysis_v1/local_rtma_bridge_v1/fig11_unseen_station_assimilation_v12_2/inputs/snotel_uv_test.npz",
+      "source_sha256": "d3e1bd28a97f6b55d5e9ebbe0fe5cccb02673189861006c90c5d7cc5b5a674ce",
+      "transformation": "Keep station/time identity and Boolean finite-observation availability; discard every observation value.",
+      "arrays": {
+        "valid_time": [
+          1460
+        ],
+        "station_id": [
+          754
+        ],
+        "available": [
+          1460,
+          754
+        ],
+        "input_mask": [
+          754
+        ],
+        "holdout_mask": [
+          754
+        ]
+      }
+    },
+    {
+      "path": "algorithms/snotel_role_assignment.py",
+      "bytes": 1483,
+      "sha256": "60e5a92d04dc627c1e8e8fc5e10f060ea14d0dd6ab178aac11a3a5fba85cdb21",
+      "source_project_relative": "runs/threebranch4_run01/paper_analysis_v1/local_rtma_bridge_v1/fig11_unseen_station_assimilation_v12_2/prepare_external_inputs.py",
+      "source_sha256": "da6750e028d48e62354467c266b185770cdb56c9eb061ec33c5278b4739bb91d",
+      "transformation": "Refactor original largest-remainder allocation and seeded ranking into a callable function; fixed eligible roster/strata supplied.",
+      "source_line_ranges": [
+        [
+          157,
+          165
+        ]
+      ]
+    },
+    {
+      "path": "splits/ghcnh_test_input_subset_hashes.npz",
+      "source_workspace_relative": ".review_tmp/chapter44_20261017/fig9_audit/verified_inputs/14_statistics.npz",
+      "source_sha256": "ee77894b9963cff0ee5c4dac1f8adf9a06d6ff82a0b81132ffe3e5c27111cee9",
+      "transformation": "Keep only UTC times, condition labels, input ID set SHA256, and input counts; exclude all error and temperature arrays.",
+      "bytes": 1139339,
+      "sha256": "0ace5171bb094c7fa96da400182695b078afbe2b06c8f17a18bc2e2c640cf5c5"
+    },
+    {
+      "path": "algorithms/replay_partitions.py",
+      "source_project_relative": "reset_training_v1/tandem_reset/prepare.py",
+      "source_sha256": "fa8f221e9a8cf97c20bf4275bfa0c5f1a17dd6782bb6d72ae21d3434cb7eaf37",
+      "transformation": "New command-line adapter around verbatim frozen sampling functions and Boolean availability; preserve original partition dictionary and JSON hash serialization.",
+      "bytes": 3029,
+      "sha256": "9571b83b40a7bbf1470979835b8287cac7b62910e22d34b467f393f927226ae4"
+    },
+    {
+      "path": "README_fixed_splits.md",
+      "transformation": "New English component documentation based on current verified frozen metadata and algorithms.",
+      "bytes": 8027,
+      "sha256": "2b57e486e77f2de8a94d0a21d26157507a1c276a038924cda7c438c308a3149b"
+    }
+  ],
+  "verification_runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "3.0.1"
+  }
+}

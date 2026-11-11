@@ -1,0 +1,6 @@
+# Frozen source and protocol files must keep their original bytes.
+# In particular, checkout newline conversion must not invalidate code_hash().
+* -text
+*.png binary
+*.pdf binary
+*.npz binary

@@ -1,0 +1,12 @@
+{
+  "main": {
+    "document": "Manuscript_Tandem-TA_English.docx",
+    "sha256": "4b936d104aa571d46f6f348f9013bafb350ef9d120ab8af8d438a4499983c3c0",
+    "tables": 4
+  },
+  "supp": {
+    "document": "Supplementary_Material_Tandem-TA_English.docx",
+    "sha256": "277fe52925f8983a2a91039df4a611caa2c17a496280465d0b76005e08a35584",
+    "tables": 4
+  }
+}

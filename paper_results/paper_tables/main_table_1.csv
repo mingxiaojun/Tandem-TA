@@ -1,0 +1,3 @@
+Stage,Inputs,Predicted increment and resulting field
+Stage 1,25 GFS meteorological channels (Section II-B).,Correction: ΔT1.Background: Tb.
+Stage 2,"Corrected background Tb; a sparse innovation field, an observation mask, scaled distance and the 15 km support-weighted innovation field.",Increment: ΔT2.Analysis: Ta.

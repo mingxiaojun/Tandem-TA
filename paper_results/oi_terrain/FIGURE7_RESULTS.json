@@ -1,0 +1,110 @@
+{
+  "status": "PASS_COMPLETE",
+  "operator": "adapted OI, deterministic, scored once",
+  "times": 72,
+  "source": "USW00094182",
+  "source_node_yx": [
+    430,
+    263
+  ],
+  "D": {
+    "n": 72,
+    "mean": 0.11152853235098685,
+    "median": 0.1127823924990859,
+    "q25": 0.10494256988006787,
+    "q75": 0.11816304886206991,
+    "minimum": 0.08775027234138462,
+    "maximum": 0.13428519790348817,
+    "n_positive": 72
+  },
+  "D_time95": [
+    0.10823635242298559,
+    0.11475330436730746
+  ],
+  "pairwise_D": {
+    "TandemDA_minus_AdaptedOI": {
+      "mean": -0.007905348794672029,
+      "paired_time95": [
+        -0.01944875726081492,
+        0.005740835937400955
+      ]
+    },
+    "NoTerrain_minus_AdaptedOI": {
+      "mean": -0.07385269129846314,
+      "paired_time95": [
+        -0.08295760007853811,
+        -0.06499456353036384
+      ]
+    },
+    "Single15_minus_AdaptedOI": {
+      "mean": -0.02022742515189516,
+      "paired_time95": [
+        -0.029612932102417878,
+        -0.010394758964989618
+      ]
+    },
+    "Single15-NoTerrain_minus_AdaptedOI": {
+      "mean": -0.08266090061508433,
+      "paired_time95": [
+        -0.09143747559497774,
+        -0.07460949020751102
+      ]
+    }
+  },
+  "source_response_minimum": 0.400177001953125,
+  "source_response_maximum": 0.429595947265625,
+  "analytic_vs_finite_difference_max_abs_at_requested_nodes": 1.5215323140336384e-05,
+  "D_analytic_max_abs_difference": 2.5275535247365477e-05,
+  "seconds": 9.25,
+  "common_time_support_unchanged": true,
+  "production_pm1_pilot_checks": [
+    {
+      "label": "figure7_index0",
+      "valid_time": "2025070800",
+      "source_id": "USW00094182",
+      "full_grid_cells": 374334,
+      "all_active_observations": 292,
+      "independent_pm1_solver_max_residual": 7.771561172376096e-15,
+      "gain_fast_vs_complete_production_finite_difference_max_abs": 0.0,
+      "query_finite_difference_vs_complete_production_max_abs": 0.0,
+      "analytic_vs_production_finite_difference_max_abs": 1.5258232445433929e-05,
+      "analytic_vs_production_finite_difference_RMS": 4.007942586612747e-06,
+      "complete_minus_analysis_sha256": "93f29eddd8d4480b7681a9b5610757673b6c5ee3d2925aa72676415bc9dd8b45",
+      "complete_plus_analysis_sha256": "8def806ae25cd17dd31fba3ee8af47a6ca299e8020356d477d8ed87ec63506e2",
+      "pass": true
+    },
+    {
+      "label": "figure7_index36",
+      "valid_time": "2025112206",
+      "source_id": "USW00094182",
+      "full_grid_cells": 374334,
+      "all_active_observations": 278,
+      "independent_pm1_solver_max_residual": 8.43769498715119e-15,
+      "gain_fast_vs_complete_production_finite_difference_max_abs": 0.0,
+      "query_finite_difference_vs_complete_production_max_abs": 0.0,
+      "analytic_vs_production_finite_difference_max_abs": 1.5255137275908862e-05,
+      "analytic_vs_production_finite_difference_RMS": 4.112819705594436e-06,
+      "complete_minus_analysis_sha256": "d12b0df5d94706febda7b192880065783a7822460493efb83a8a74a53372f6d8",
+      "complete_plus_analysis_sha256": "99626765bc31fba62db695a2d4e6f8ca099de81bd2f2c51f662031f09af53cf0",
+      "pass": true
+    },
+    {
+      "label": "figure7_index71",
+      "valid_time": "2026032318",
+      "source_id": "USW00094182",
+      "full_grid_cells": 374334,
+      "all_active_observations": 290,
+      "independent_pm1_solver_max_residual": 9.769962616701378e-15,
+      "gain_fast_vs_complete_production_finite_difference_max_abs": 0.0,
+      "query_finite_difference_vs_complete_production_max_abs": 0.0,
+      "analytic_vs_production_finite_difference_max_abs": 1.5258560487711936e-05,
+      "analytic_vs_production_finite_difference_RMS": 4.072630239724732e-06,
+      "complete_minus_analysis_sha256": "52e6e4fcd036a09b38e29c8f61d2934cc18ad99cfd4ec8a38acd7baf27223c16",
+      "complete_plus_analysis_sha256": "e4b15db3cbdb6c388809b5435ef63102f0e59635a4df8c098da9f98cd71b5641",
+      "pass": true
+    }
+  ],
+  "data_path": "C:\\Users\\mingx\\Documents\\ChatGPT\\AI资料同化\\analysis_outputs\\adapted_oi_terrain_response_20261020_v1\\figure7_oi_responses.npz",
+  "data_sha256": "15422f4f395e46f01a4c50e113d4c17ebe503806f4bac4603877c1dfe7bbbe5e",
+  "interval": "5000 paired circular 7-calendar-day bootstrap; original 365-day support, seed20261014, pointwise descriptive"
+}

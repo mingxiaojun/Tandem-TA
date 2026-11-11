@@ -1,0 +1,11 @@
+{
+  "project_root": "../../../tandem_data/project",
+  "dataset_root": "../../../tandem_data/gfs_hrrr_t2m_dataset_common_grid_f012",
+  "station_root": "../../../tandem_data/station_contract",
+  "background_root": "../../../tandem_data/backgrounds/hybrid",
+  "stage1_stats": "../../../tandem_data/stage1/biasnet_normalization_stats.json",
+  "terrain_npy": "../../../tandem_data/static/glo30_terrain_indices_common_grid.npy",
+  "stage1_best": "../../../tandem_data/stage1/best.pt",
+  "work_root": "../work",
+  "path_map": {}
+}

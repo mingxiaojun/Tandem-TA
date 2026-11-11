@@ -1,0 +1,10 @@
+Method,Backgroundtraining / evaluation,Analysis configuration
+Single15,Stage1 OOF / full,Two stages; 15 km; terrain (main)
+Single15-NoSmooth,Stage1 OOF / full,Single15; standardized 15 km smoothed innovation field fixed to zero
+FiveScale,Stage1 OOF / full,Two stages; five-scale ablation; terrain
+Direct-DL,GFS / GFS,One stage; five scales; terrain
+NoTerrain,Stage1 OOF / full,FiveScale; omit 8 terrain inputs; retain lat/lon
+Single15-NoTerrain,Stage1 OOF / full,Single15; omit 8 terrain inputs; retain lat/lon
+NoBGReg,Stage1 OOF / full,FiveScale without the background penalty
+InSampleBG,Stage1 full-fit / full,FiveScale with in-sample training backgrounds
+Stage1+OI,OOF calibration / full,Optimal interpolation; validation-selected parameters

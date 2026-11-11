@@ -1,0 +1,7 @@
+-r requirements-evaluation.txt
+cartopy>=0.22
+pillow>=10
+reportlab>=4
+lxml>=4.9
+pypdf>=4
+xarray>=2023.1

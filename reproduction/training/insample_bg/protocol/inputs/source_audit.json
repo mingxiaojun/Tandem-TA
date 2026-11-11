@@ -1,0 +1,14 @@
+{
+  "n_training_times": 2922,
+  "n_active_station_ids": 559,
+  "metadata_sha256": "885156f8b8cb29a3add95ed7ef413f920a1245a7be5732cb5617e99bc8f653be",
+  "training_npz_inventory_sha256": "66d58fee618562a3583846a5e53a36a6d4b582cfe334b4a61a67460368d26e6e",
+  "coordinates_changed_over_0_001deg": {},
+  "selection_data": "training station identities, static metadata and training availability only; no temperature values or model outputs read",
+  "unused_metadata_column_warning": "icao contains only country-code-like US/MX values; not used for identity matching",
+  "source_project": "H:\\TandemDA_ThreeBranch_4Fold",
+  "external_sources": {
+    "snotel_frozen_legacy_roles.csv": "runs/threebranch4_run01/paper_analysis_v1/local_rtma_bridge_v1/fig09_controlled_snotel_20261001/frozen_inputs/snotel_uv_stations.csv",
+    "montana_station_metadata.csv": "workbench/external_three_networks_test_20261001/Montana_HydroMet/station_metadata.csv"
+  }
+}

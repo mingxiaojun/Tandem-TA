@@ -1,0 +1,73 @@
+﻿left,right,target,metric,difference_K,CI95_low_K,CI95_high_K,interval_excludes_zero,direction
+GHCNh-only,Stage1,GHCNh holdouts,RMSE,-0.24249506045039637,-0.27507409619796963,-0.2138245355291035,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+GHCNh-only,Stage1,GHCNh holdouts,MAE,-0.19565392345693722,-0.2175179752293758,-0.17592462930918273,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+GHCNh-only,Stage1,GHCNh holdouts,Bias,-0.1990983433870045,-0.2398923148218552,-0.1596938620394429,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+GHCNh-only,Stage1,SNOTEL holdouts,RMSE,-0.03285140481582527,-0.04520337045622567,-0.02111499880713457,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+GHCNh-only,Stage1,SNOTEL holdouts,MAE,-0.02428615157268288,-0.03433884394376067,-0.014627028371454348,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+GHCNh-only,Stage1,SNOTEL holdouts,Bias,-0.1521514327027573,-0.18285818856029376,-0.12410898417364019,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+GHCNh-only,Stage1,RTMA land grid,RMSE,-0.1757807075881781,-0.19220234041862314,-0.16022710978639854,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+GHCNh-only,Stage1,RTMA land grid,MAE,-0.13002313046484715,-0.14116314954099143,-0.11961971555794218,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+GHCNh-only,Stage1,RTMA land grid,Bias,-0.20053874016085277,-0.24051715994300668,-0.16242913772549447,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,Stage1,GHCNh holdouts,RMSE,0.06734860980375501,0.04567971063632504,0.08837251416494188,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,Stage1,GHCNh holdouts,MAE,0.06770671814906803,0.05474209635274986,0.08017326121568301,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,Stage1,GHCNh holdouts,Bias,-0.036181821325605656,-0.09450812408586254,0.025508709755577952,False,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,Stage1,SNOTEL holdouts,RMSE,-0.24401076611872652,-0.2594471413775148,-0.2285411185395028,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,Stage1,SNOTEL holdouts,MAE,-0.21695277964031479,-0.22947968106613298,-0.20499567073449018,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,Stage1,SNOTEL holdouts,Bias,0.09577372873858536,0.033164610947390864,0.16040471538001366,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,Stage1,RTMA land grid,RMSE,0.06214749754812643,0.04369925913948401,0.08116248010345474,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,Stage1,RTMA land grid,MAE,0.060638728063939995,0.04819793063707871,0.07393825341340862,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,Stage1,RTMA land grid,Bias,-0.04750900285930429,-0.1074618666381381,0.015380538765539782,False,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,Stage1,GHCNh holdouts,RMSE,-0.17668338775191872,-0.20810851445570233,-0.14902176239439505,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,Stage1,GHCNh holdouts,MAE,-0.14020173301419714,-0.1602541924049089,-0.12152196392828288,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,Stage1,GHCNh holdouts,Bias,-0.13468961180864378,-0.16162262008812137,-0.10778874890711204,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,Stage1,SNOTEL holdouts,RMSE,-0.23788783854113005,-0.2528626641537119,-0.22255178425956632,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,Stage1,SNOTEL holdouts,MAE,-0.20858719923127533,-0.22031244512287487,-0.19748553286843937,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,Stage1,SNOTEL holdouts,Bias,0.05364383141654454,0.006334769954191099,0.10287053350675329,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,Stage1,RTMA land grid,RMSE,-0.12317761007555594,-0.13944524384384677,-0.1076388785460486,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,Stage1,RTMA land grid,MAE,-0.08383731213645329,-0.09546019205146589,-0.07241497712935059,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,Stage1,RTMA land grid,Bias,-0.11536380012900607,-0.1462659776060821,-0.08330389220983689,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-zero,Stage1,GHCNh holdouts,RMSE,0.012505673580252452,0.007828266693398384,0.01702322599216591,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-zero,Stage1,GHCNh holdouts,MAE,0.016819268701349754,0.013140728958334746,0.020310519848491405,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-zero,Stage1,GHCNh holdouts,Bias,-0.10859191220542619,-0.11872347201167253,-0.09873353183722271,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-zero,Stage1,SNOTEL holdouts,RMSE,0.023844604772005784,0.016925991011007856,0.031109817622471492,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-zero,Stage1,SNOTEL holdouts,MAE,0.02286920045155516,0.01649150816732232,0.029573399832552937,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-zero,Stage1,SNOTEL holdouts,Bias,-0.1417828174497416,-0.15373594797207435,-0.13084510362128288,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-zero,Stage1,RTMA land grid,RMSE,0.00984403094129882,0.0045089572581658525,0.014625477151467099,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-zero,Stage1,RTMA land grid,MAE,0.013311871083785398,0.008047999018478852,0.018075159626548876,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-zero,Stage1,RTMA land grid,Bias,-0.16349847613304705,-0.17544258548203712,-0.15272125270735162,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,GHCNh-only,GHCNh holdouts,RMSE,0.3098436702541514,0.27337036596395803,0.34961320062992113,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,GHCNh-only,GHCNh holdouts,MAE,0.26336064160600525,0.2398118738662992,0.2906223823692489,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,GHCNh-only,GHCNh holdouts,Bias,0.16291652206139884,0.07058911010190634,0.2539489933859793,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,GHCNh-only,SNOTEL holdouts,RMSE,-0.21115936130290125,-0.22910272121943367,-0.19567773462133073,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,GHCNh-only,SNOTEL holdouts,MAE,-0.1926666280676319,-0.20823547183132,-0.178748753537699,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,GHCNh-only,SNOTEL holdouts,Bias,0.24792516144134266,0.17100838907873622,0.3263989697172286,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,GHCNh-only,RTMA land grid,RMSE,0.23792820513630453,0.2138816575173557,0.2639821166832337,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,GHCNh-only,RTMA land grid,MAE,0.19066185852878714,0.17601867974306412,0.206681573106894,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,GHCNh-only,RTMA land grid,Bias,0.15302973730154848,0.06442979398464205,0.2447922829879978,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,GHCNh-only,GHCNh holdouts,RMSE,0.06581167269847765,0.054524761900417315,0.07742220236830617,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,GHCNh-only,GHCNh holdouts,MAE,0.05545219044274008,0.04850249281542003,0.06240303095124872,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,GHCNh-only,GHCNh holdouts,Bias,0.06440873157836072,0.021002825704928636,0.1085272273191103,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,GHCNh-only,SNOTEL holdouts,RMSE,-0.20503643372530478,-0.2221214372671315,-0.19029938361283344,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,GHCNh-only,SNOTEL holdouts,MAE,-0.18430104765859245,-0.1988474468605403,-0.17155357780191638,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,GHCNh-only,SNOTEL holdouts,Bias,0.20579526411930182,0.14683868274061965,0.2671062460531707,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,GHCNh-only,RTMA land grid,RMSE,0.052603097512622154,0.04458364393379291,0.06143227105420862,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,GHCNh-only,RTMA land grid,MAE,0.04618581832839386,0.04056047362531519,0.05258910373659385,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,GHCNh-only,RTMA land grid,Bias,0.08517494003184671,0.03355325621184501,0.13901891810420478,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,SNOTEL-zero,GHCNh holdouts,RMSE,0.05484293622350256,0.03383153080829838,0.07496988279981905,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,SNOTEL-zero,GHCNh holdouts,MAE,0.05088744944771828,0.03817386742372426,0.0630234609358179,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,SNOTEL-zero,GHCNh holdouts,Bias,0.07241009087982053,0.008393112226087072,0.13828636586485082,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,SNOTEL-zero,SNOTEL holdouts,RMSE,-0.2678553708907323,-0.2858374753547904,-0.2513609604514673,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,SNOTEL-zero,SNOTEL holdouts,MAE,-0.23982198009186995,-0.2558456076241712,-0.22593464198868923,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,SNOTEL-zero,SNOTEL holdouts,Bias,0.23755654618832697,0.168827806402864,0.30741721370247155,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,SNOTEL-zero,RTMA land grid,RMSE,0.05230346660682761,0.03300193204580469,0.07263620957264566,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,SNOTEL-zero,RTMA land grid,MAE,0.0473268569801546,0.03428004269439807,0.06080871277515737,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+SNOTEL-only,SNOTEL-zero,RTMA land grid,Bias,0.11598947327374276,0.05031383956268441,0.18650409811689767,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,SNOTEL-only,GHCNh holdouts,RMSE,-0.24403199755567373,-0.2760442868519988,-0.21572284618284177,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,SNOTEL-only,GHCNh holdouts,MAE,-0.20790845116326517,-0.23034623437896076,-0.18860748306855638,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,SNOTEL-only,GHCNh holdouts,Bias,-0.09850779048303812,-0.1485871030702249,-0.0491142197043326,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,SNOTEL-only,SNOTEL holdouts,RMSE,0.006122927577596471,0.0042530173667198355,0.008031020021778423,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,SNOTEL-only,SNOTEL holdouts,MAE,0.008365580409039453,0.006607326285949217,0.010322009954634179,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,SNOTEL-only,SNOTEL holdouts,Bias,-0.042129897322040824,-0.060313582483980124,-0.024528077360629303,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,SNOTEL-only,RTMA land grid,RMSE,-0.18532510762368237,-0.20443698329628773,-0.16739004525966425,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,SNOTEL-only,RTMA land grid,MAE,-0.14447604020039329,-0.156816289838488,-0.13335258747011516,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation
+Joint,SNOTEL-only,RTMA land grid,Bias,-0.06785479726970178,-0.10540833788541842,-0.03135150792703196,True,left minus right; negative is lower RMSE/MAE; Bias requires magnitude interpretation

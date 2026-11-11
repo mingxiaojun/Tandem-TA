@@ -1,0 +1,151 @@
+{
+  "protocol_id": "grs_holdout20_v1",
+  "frozen_date_local": "2026-10-07",
+  "files": [
+    {
+      "path": "finalize_freeze.py",
+      "bytes": 6828,
+      "sha256": "9ad16b07109ad811d5f432075763360a88abdebecf6e1c444a3d9eef8909cc3d"
+    },
+    {
+      "path": "freeze_stations.py",
+      "bytes": 14927,
+      "sha256": "87067010dba21df9179c406ae641656e02288a23d6c2882000cb07a2dc2842a0"
+    },
+    {
+      "path": "FROZEN_PROTOCOL.md",
+      "bytes": 10761,
+      "sha256": "67e6f1837d26ab5aaf8cf4bea828f3ce3b5209211a6eff159deb5f41b7933b85"
+    },
+    {
+      "path": "inputs/ghcnh_regional_catalog.csv",
+      "bytes": 93510,
+      "sha256": "885156f8b8cb29a3add95ed7ef413f920a1245a7be5732cb5617e99bc8f653be"
+    },
+    {
+      "path": "inputs/ghcnh_training_universe.csv",
+      "bytes": 48557,
+      "sha256": "c6ebbf704812c8b88a32d9af670af8a4a5aca73234136e7012eacca19a1e995a"
+    },
+    {
+      "path": "inputs/legacy_train_time_manifest.csv",
+      "bytes": 634165,
+      "sha256": "9ee94ff9075a76661f147ffd063d7e045afd507e2c0acd906f565406e098672b"
+    },
+    {
+      "path": "inputs/montana_station_metadata.csv",
+      "bytes": 20772,
+      "sha256": "434b927c2c00a155fb785a30ea17978bcf6c872897ba9712f24d8898209828c0"
+    },
+    {
+      "path": "inputs/snotel_frozen_legacy_roles.csv",
+      "bytes": 331070,
+      "sha256": "9ad368af2b7f51a76f317aa857b9dec35d7b561bf518a519aced12d5327b0073"
+    },
+    {
+      "path": "inputs/source_audit.json",
+      "bytes": 955,
+      "sha256": "599a116421c10d114dee40acb1e4eb2084d63c8275c64f1012837282a8a5a8d3"
+    },
+    {
+      "path": "inputs/train_station_source_sha256.json",
+      "bytes": 429537,
+      "sha256": "66d58fee618562a3583846a5e53a36a6d4b582cfe334b4a61a67460368d26e6e"
+    },
+    {
+      "path": "inputs/upstream_stage1_and_code_sha256.json",
+      "bytes": 6891,
+      "sha256": "8738b92c759e24e12e959258825f6b087b2a13b28a69ae015e935edcb9b03ccb"
+    },
+    {
+      "path": "plot_station_distribution.py",
+      "bytes": 4084,
+      "sha256": "fcd05929df3f0a373b5c4e4e0143e209bc782c879a6e56981bbda375fcbc062d"
+    },
+    {
+      "path": "protocol.json",
+      "bytes": 6903,
+      "sha256": "e6c41f038270fba33ef6dd7f7deea339a984070fe54eed08f887021944fbcfb2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1288,
+      "sha256": "ea0ba83ba231d4c36319b04a21352fb8ee238393dd9ace60fb9cbf3bea3161ab"
+    },
+    {
+      "path": "station_audit.ipynb",
+      "bytes": 1534,
+      "sha256": "46556ada7627193bd89d513618e6c949a67e5b6cda09df3ae1e7470c2fc82708"
+    },
+    {
+      "path": "station_distribution.pdf",
+      "bytes": 91948,
+      "sha256": "c0365dfc6f6f64b632b61e2d4c985ecded57e7f99f631f3a54fa75cae4fcc705"
+    },
+    {
+      "path": "station_roles.py",
+      "bytes": 2694,
+      "sha256": "fcfc8339727a919ed86eeb6cd3bd979bb911277830b8fd976ee7e4e8ce265f91"
+    },
+    {
+      "path": "stations/all_catalog_holdout_guard_ids.txt",
+      "bytes": 1560,
+      "sha256": "6d934f234e8db29cfdcee60d47784fb89f2ba66ef06b370e7bf53907b6fa7106"
+    },
+    {
+      "path": "stations/balance_by_elevation_and_space.csv",
+      "bytes": 1883,
+      "sha256": "ac56f50c5bffab7c31e5fde12e4f0e8b577f2aec5449e1502ef7109b7ff468df"
+    },
+    {
+      "path": "stations/cross_network_role_audit.csv",
+      "bytes": 68476,
+      "sha256": "288670106b6dca867bc245eba6297872a96fe0e281bef1ab83a95e29343d5e79"
+    },
+    {
+      "path": "stations/development_80pct.csv",
+      "bytes": 61359,
+      "sha256": "8b03fee256012a52065bfde911db8e84ed8d6eebc08db3baa365b6247ac89110"
+    },
+    {
+      "path": "stations/development_ids.txt",
+      "bytes": 5811,
+      "sha256": "b4f4adc93f4c8bb71d52e9674c007c3f80a772d3f1a8b05177c6d26bd1151c49"
+    },
+    {
+      "path": "stations/nearby_identity_guard_edges.csv",
+      "bytes": 10836,
+      "sha256": "8bea203845e48b6e65e3ac239224c03014fed02ffdef85ed2d437c3ed781a25c"
+    },
+    {
+      "path": "stations/permanent_holdout_20pct.csv",
+      "bytes": 16305,
+      "sha256": "d00b00257e18c55644b20ed99003381384e54a356a78d6319b49a228e85914d1"
+    },
+    {
+      "path": "stations/permanent_holdout_ids.txt",
+      "bytes": 1456,
+      "sha256": "46c72d97d5ba8e978ed6019da2ee3d496dce51c5713e93fd5f3f7fe3b2dc9577"
+    },
+    {
+      "path": "stations/regional_catalog_role_guard.csv",
+      "bytes": 157200,
+      "sha256": "67f4274424f7560517e065897f05a2dd40a38b9f328acb2664ec1acfde17f5b0"
+    },
+    {
+      "path": "stations/selection_summary.json",
+      "bytes": 2445,
+      "sha256": "c5e08828ef62de31d7cb8e9c7dd1d9cd36bef1a7b57480b3770e0c15e9328347"
+    },
+    {
+      "path": "stations/station_roles.csv",
+      "bytes": 77482,
+      "sha256": "e427d77fbd98071c86655aac67dd9ab7ad5d3a36b2770a17a25ff9a50cb611e4"
+    },
+    {
+      "path": "verify_freeze.py",
+      "bytes": 2473,
+      "sha256": "98c8afc357efc35061f293c0697c0dfd848b3e0cacd236702674f95d54913a0d"
+    }
+  ]
+}

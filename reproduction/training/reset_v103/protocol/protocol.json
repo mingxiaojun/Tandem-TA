@@ -1,0 +1,253 @@
+{
+  "protocol_id": "grs_holdout20_v1",
+  "status": "FROZEN_DESIGN",
+  "frozen_date_local": "2026-10-07",
+  "timezone": "Asia/Shanghai",
+  "training_implementation_status": "PENDING_INTEGRATION_DO_NOT_LAUNCH_LEGACY_MATRIX",
+  "user_confirmed": [
+    "fixed_station_all_time_holdout",
+    "20pct_with_spatial_balance_and_proportional_elevation",
+    "physical_K_loss_and_development_station_RMSE_selection",
+    "single_seed_then_three_seeds",
+    "server_only_training"
+  ],
+  "station_roles_sha256": "e427d77fbd98071c86655aac67dd9ab7ad5d3a36b2770a17a25ff9a50cb611e4",
+  "station_selection": {
+    "version": "grs_holdout20_v1",
+    "selection_seed": 20261007,
+    "active_station_ids": 559,
+    "permanent_holdout_ids": 112,
+    "development_ids": 447,
+    "active_identity_guard_groups": 556,
+    "held_identity_guard_groups": 110,
+    "catalog_ids_blocked_from_inputs": 120,
+    "nearby_catalog_pairs": 119,
+    "elevation_quotas": {
+      "below_500m": 43,
+      "500_to_1500m": 36,
+      "1500_to_2500m": 30,
+      "at_least_2500m": 3
+    },
+    "spatial_cells": 40,
+    "spatial_cell_targets": {
+      "0_1": 6,
+      "0_2": 8,
+      "0_3": 3,
+      "0_4": 4,
+      "0_5": 2,
+      "0_6": 2,
+      "1_0": 7,
+      "1_1": 5,
+      "1_2": 2,
+      "1_3": 2,
+      "1_4": 1,
+      "1_5": 3,
+      "1_6": 2,
+      "2_0": 6,
+      "2_1": 3,
+      "2_2": 1,
+      "2_3": 2,
+      "2_4": 2,
+      "2_5": 5,
+      "2_6": 6,
+      "3_0": 2,
+      "3_1": 1,
+      "3_2": 1,
+      "3_3": 2,
+      "3_4": 3,
+      "3_5": 2,
+      "3_6": 3,
+      "4_0": 5,
+      "4_1": 2,
+      "4_2": 2,
+      "4_3": 2,
+      "4_4": 2,
+      "4_5": 2,
+      "4_6": 3,
+      "5_0": 3,
+      "5_1": 1,
+      "5_2": 1,
+      "5_4": 1,
+      "5_5": 1,
+      "5_6": 1
+    },
+    "spatial_cells_with_holdout": 40,
+    "spatial_cell_quota_max_abs_deviation": 0,
+    "cells_with_at_least_5_stations_without_holdout": 0,
+    "min_holdout_to_development_km": 3.588868119843465,
+    "mean_training_availability_holdout": 0.9279633568006258,
+    "mean_training_availability_development": 0.9188559519926746,
+    "space_grid": {
+      "origin_lat": 32.0,
+      "origin_lon": -124.0,
+      "degrees": 3.0
+    },
+    "nearby_group_threshold_km": 1.0,
+    "objective": {
+      "cell_quota_weight": 1000,
+      "joint_space_elevation_weight": 20,
+      "availability_weight": 5,
+      "50km_repulsion_weight": 0.05,
+      "exact_integer_transportation": true,
+      "feasible_group_allocations": 4,
+      "within_stratum_swaps_per_allocation": 5000,
+      "accepted_swaps_best_allocation": 83
+    },
+    "selection_excluded": [
+      "temperature_values",
+      "validation_availability",
+      "test_availability",
+      "model_predictions",
+      "model_errors"
+    ],
+    "external_snotel_role_counts": {
+      "U": 528,
+      "V": 226
+    },
+    "unknown_future_alias_policy": "do not add a new source until identifier and 1km proximity screening against the complete frozen regional guard catalog has passed; known matching holdout identities always remain blocked",
+    "station_roles_sha256": "e427d77fbd98071c86655aac67dd9ab7ad5d3a36b2770a17a25ff9a50cb611e4"
+  },
+  "time_split": {
+    "train": [
+      "2023-01-01",
+      "2024-12-31"
+    ],
+    "validation": [
+      "2025-01-01",
+      "2025-06-30"
+    ],
+    "historical_test": [
+      "2025-07-01",
+      "2026-06-30"
+    ],
+    "counts": {
+      "train": 2922,
+      "validation": 724,
+      "historical_test": 1460
+    }
+  },
+  "stage1": {
+    "loss": "original_E1_unchanged",
+    "reuse_current_full_and_fourfold_if_provenance_passes": true,
+    "weights_transferred_to_stage2": false,
+    "grid_reference": "HRRR_not_independent_truth"
+  },
+  "models": [
+    "A_eq",
+    "B",
+    "D",
+    "S",
+    "F"
+  ],
+  "training_seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "data_seed": 20260819,
+  "single_scale_candidates_km": [
+    5,
+    15,
+    30,
+    50,
+    100
+  ],
+  "single_scale_selection": "seed2026_development_validation_RMSE; ascending_scale_tiebreak; shared_by_S_F_all_seeds",
+  "loss_C": {
+    "coordinate_system": "physical_K_after_inverse_normalization",
+    "type": "smooth_l1",
+    "beta_K": 1.0,
+    "weights": {
+      "grid": 0.5,
+      "development_query": 0.25,
+      "input_grid": 0.1,
+      "first_grid_difference": 0.1,
+      "background": 0.05
+    },
+    "gradient_operator": "same_adjacent_grid_first_difference_in_K_not_K_per_km",
+    "weight_denominator": "sum_of_configured_weights",
+    "empty_term": "finite_zero_without_data_dependent_weight_renormalization",
+    "background_sensitivity": {
+      "models": [
+        "A_eq",
+        "B"
+      ],
+      "seeds": [
+        2026
+      ],
+      "background_weight": 0.0,
+      "weight_denominator": 0.95
+    }
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "lr": 0.0001,
+    "weight_decay": 1e-05,
+    "clip_grad_norm": 1.0,
+    "effective_batch_size": 12,
+    "backbone_lr_ratio": 1.0,
+    "freeze_backbone_epochs": 0,
+    "scheduler": "0.1+0.9*(1+cos(pi*min(epoch,50)/50))/2"
+  },
+  "checkpoint_selection": {
+    "metric": "pooled_development_query_RMSE_K",
+    "validation_realization": "r00",
+    "validation_coverage_fraction_of_P": 1.0,
+    "max_epochs": 50,
+    "min_epochs": 10,
+    "patience": 5,
+    "min_delta_K": 0.001,
+    "automatic_final_test": false
+  },
+  "coverage": {
+    "training_realizations_per_time": 4,
+    "candidate_pool_fraction_of_development": 0.7,
+    "training_zero_fraction": 0.1,
+    "nonzero_training_fractions_of_P": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "evaluation_fractions_of_P": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "nested_subsets": 5,
+    "evaluation_records_fixed": true
+  },
+  "uncertainty": {
+    "time_block_days": 7,
+    "paired_bootstrap_replicates": 5000,
+    "training_seed_results_reported_separately": true,
+    "station_guard_group_resampling": "sensitivity",
+    "frozen_stage1_seed_limit_disclosed": true
+  },
+  "training_fit_budget": {
+    "main_matrix": 15,
+    "additional_single_scale_fits": 4,
+    "background_sensitivity": 2,
+    "base_total": 21,
+    "stage1_refits_if_required": 5
+  },
+  "required_server_gates": [
+    "role_zero_overlap",
+    "all_source_alias_screen",
+    "common_time_and_input_hashes",
+    "train_only_statistics",
+    "A_eq_capacity_and_FLOPs_record",
+    "physical_loss_check",
+    "finite_empty_observation_loss",
+    "background_provenance_hash",
+    "epoch_end_DDP_aggregation",
+    "explicit_final_test_gate"
+  ],
+  "change_policy": "New protocol version required; never replace frozen station roles in place; disclose any changes after final-test inspection."
+}

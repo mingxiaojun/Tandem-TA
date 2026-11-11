@@ -1,0 +1,186 @@
+{
+  "project": "H:\\TandemDA_ThreeBranch_4Fold",
+  "purpose": "retain current full and four-fold Stage-1 plus source provenance; not a claim that new training code is implemented",
+  "files": [
+    {
+      "path": "biasnet_normalization_stats.json",
+      "bytes": 3270,
+      "sha256": "6760b1a6c9e3115f04dd9d3b41427682292f4de167673bd1e316afea24246e21"
+    },
+    {
+      "path": "compute_stage2_stats.py",
+      "bytes": 9678,
+      "sha256": "44713207212a6975672ade12ac79cdc2cb6aeb740f0f88fa3b50cc57e6c5b8d7"
+    },
+    {
+      "path": "make_stage2_station_contract.py",
+      "bytes": 8521,
+      "sha256": "383dd210d178e6a918ea0fdde65c54880146832227780c5a30ba64c9ae14df98"
+    },
+    {
+      "path": "models/__init__.py",
+      "bytes": 61,
+      "sha256": "17a41d7a43e34d8a6536051e869e458dc583e692e95fc6a0b7c541c78c44e0ab"
+    },
+    {
+      "path": "models/blocks_source.py",
+      "bytes": 7153,
+      "sha256": "f4b55af386d3472f24be83df7097dce57b9f8e5ec14f34dc355dd23683a7c1cf"
+    },
+    {
+      "path": "models/tandem.py",
+      "bytes": 7391,
+      "sha256": "f58c9667bd8b3b8993c0ac586d900ab1ba944c23b64fdb51ce8f901b60d0b956"
+    },
+    {
+      "path": "physics_loss_stats.json",
+      "bytes": 538,
+      "sha256": "78ed8999723c7c83b02a25257a103c2977dadb6bb204ebc6006912840f3850a7"
+    },
+    {
+      "path": "runs/threebranch4_run01/backgrounds/hybrid/manifest_test.csv",
+      "bytes": 1121399,
+      "sha256": "9007802756b5b175826783172aed2a82ec11829eedcecf27ea20e8e77372daca"
+    },
+    {
+      "path": "runs/threebranch4_run01/backgrounds/hybrid/manifest_train.csv",
+      "bytes": 1633517,
+      "sha256": "226875c970580ecba484cd12ffde7abb3e1e2b6930ad4acc4a16a022083ee3b0"
+    },
+    {
+      "path": "runs/threebranch4_run01/backgrounds/hybrid/manifest_val.csv",
+      "bytes": 555427,
+      "sha256": "ef043676ccc0a3436a69ce946e7b255b7896cc8a6857efb35d154200154c3a8c"
+    },
+    {
+      "path": "runs/threebranch4_run01/fold_plan/F1/manifest_heldout.csv",
+      "bytes": 447768,
+      "sha256": "5275b718ecc900e829260c5c28f67b48c17072351779e2d076cac960169860a2"
+    },
+    {
+      "path": "runs/threebranch4_run01/fold_plan/F1/manifest_train.csv",
+      "bytes": 1225248,
+      "sha256": "21012d59241638b22c301df2fcc2dcca6e0eb3d39e20a39b492691a72b89cbf1"
+    },
+    {
+      "path": "runs/threebranch4_run01/fold_plan/F1/manifest_val.csv",
+      "bytes": 136528,
+      "sha256": "a379a572f212a44732140bb829ab8e5746dbe758fd987d9675f8f10d62ea89ca"
+    },
+    {
+      "path": "runs/threebranch4_run01/fold_plan/F1/physics_loss_stats.json",
+      "bytes": 565,
+      "sha256": "87bf79fecb85b4d5fe2269dc2213bc07f72a0b812dd2a4fbe5084cde700c4dc8"
+    },
+    {
+      "path": "runs/threebranch4_run01/fold_plan/F2/manifest_heldout.csv",
+      "bytes": 456448,
+      "sha256": "ef5bf43f4511229ab8fdfac18964d7849b64e5d624595d86afca772bf460bcaa"
+    },
+    {
+      "path": "runs/threebranch4_run01/fold_plan/F2/manifest_train.csv",
+      "bytes": 1215328,
+      "sha256": "6e8d8b1bde8caf15372d4f9d8e6f32f8beaee09f373c8eeaeb081641aad1e3fe"
+    },
+    {
+      "path": "runs/threebranch4_run01/fold_plan/F2/manifest_val.csv",
+      "bytes": 135288,
+      "sha256": "b4e9899a62f5859370e4b36db655ba377fe0cfd6d98114d6e01468ab81e804e5"
+    },
+    {
+      "path": "runs/threebranch4_run01/fold_plan/F2/physics_loss_stats.json",
+      "bytes": 590,
+      "sha256": "8c8d7f513743207a1d787464fdb27e82cf07f343bce60ef673de60923ad68023"
+    },
+    {
+      "path": "runs/threebranch4_run01/fold_plan/F3/manifest_heldout.csv",
+      "bytes": 451488,
+      "sha256": "14e09b3045a6354bf6b94e72687ec400ad0c5f58734d658a2d76d2379782f42b"
+    },
+    {
+      "path": "runs/threebranch4_run01/fold_plan/F3/manifest_train.csv",
+      "bytes": 1220288,
+      "sha256": "b3d0864e4072dc38410dda2e959a02d36f7a8d106551f396e1a3cc7a415b27e7"
+    },
+    {
+      "path": "runs/threebranch4_run01/fold_plan/F3/manifest_val.csv",
+      "bytes": 135288,
+      "sha256": "bdf2efd1e799423722997eb400564031a291d0505bfb2b0fa044f86a17ec6276"
+    },
+    {
+      "path": "runs/threebranch4_run01/fold_plan/F3/physics_loss_stats.json",
+      "bytes": 577,
+      "sha256": "8af9e363198f22a733584f3ec990509f908ad449cd68391460aa82509860bd8b"
+    },
+    {
+      "path": "runs/threebranch4_run01/fold_plan/F4/manifest_heldout.csv",
+      "bytes": 456448,
+      "sha256": "2c656c5cab8439840e1f3112411f81352a87290f647a27d4bdf23fb8bece7242"
+    },
+    {
+      "path": "runs/threebranch4_run01/fold_plan/F4/manifest_train.csv",
+      "bytes": 1217808,
+      "sha256": "32a43b16f00842d7fd096e888670fa01d66b64b8cfcd3da8912a4963ef558234"
+    },
+    {
+      "path": "runs/threebranch4_run01/fold_plan/F4/manifest_val.csv",
+      "bytes": 135288,
+      "sha256": "d9458f4c128b1b63e30a1650e3544adf36bc6bef016dcf66e9ef067fb6dd844b"
+    },
+    {
+      "path": "runs/threebranch4_run01/fold_plan/F4/physics_loss_stats.json",
+      "bytes": 613,
+      "sha256": "223a62a32ae4ac9b35e16bcbe79855ba7d83650659812b3b7d9435bcdceddef6"
+    },
+    {
+      "path": "runs/threebranch4_run01/fold_plan/fold_plan.json",
+      "bytes": 1517,
+      "sha256": "0137429ce7d2b183f1973d48b45d70d1b0fc6a3cfac0d0d1c9e13b5205389c4e"
+    },
+    {
+      "path": "runs/threebranch4_run01/stage1_folds/F1/best.pt",
+      "bytes": 218339521,
+      "sha256": "2b84bc55e02a1394b164a53b52f27999ef40f0dc055d12d320f19485154957ca"
+    },
+    {
+      "path": "runs/threebranch4_run01/stage1_folds/F2/best.pt",
+      "bytes": 218339521,
+      "sha256": "efed99599545ca0b3b7baec54f5d5aa8fda90abb79081f7cd54480ca767862e5"
+    },
+    {
+      "path": "runs/threebranch4_run01/stage1_folds/F3/best.pt",
+      "bytes": 218339521,
+      "sha256": "404267dd67ce039341649b43a526770c5052cade2b456d2d39db040aeec066da"
+    },
+    {
+      "path": "runs/threebranch4_run01/stage1_folds/F4/best.pt",
+      "bytes": 218339521,
+      "sha256": "c0f4175bfbb16f3f9fe461e580e7526bd75d9b46367d0c7ce8540e51b4243187"
+    },
+    {
+      "path": "runs/threebranch4_run01/stage1_full/best.pt",
+      "bytes": 218339393,
+      "sha256": "afde64cfc7c3e2f44c9229467da48420fc5370a3134af08e4007aef2561de1fc"
+    },
+    {
+      "path": "stage2_contract.py",
+      "bytes": 1166,
+      "sha256": "bdfddadb599f6d868d296833fd4f91c3be7cc3d4e50fbadebec049cc0fdf4237"
+    },
+    {
+      "path": "train_stage1.py",
+      "bytes": 37162,
+      "sha256": "5e3e4e36a74f33b1b9bd9dad66ca0658767786b530940b6fda6bac8e0a8e407b"
+    },
+    {
+      "path": "train_stage2.py",
+      "bytes": 47468,
+      "sha256": "461d055aa080d361147a0e94191a85fcd14b2805145ac4ab72fe06303a3c95ea"
+    },
+    {
+      "path": "training_support.py",
+      "bytes": 7719,
+      "sha256": "7975f31446604d811a5919abd8c510015296de0755f29d1f6999d4318ae3eb79"
+    }
+  ]
+}

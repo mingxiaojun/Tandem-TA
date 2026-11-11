@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "files_sha256_verified": 29,
+  "holdout_ids": 112,
+  "development_ids": 447,
+  "held_catalog_guard_ids": 120,
+  "spatial_cells_covered": 40,
+  "leakage_guard_negative_checks": 3,
+  "server_model_training_performed": false,
+  "implementation_status": "PENDING_INTEGRATION_DO_NOT_LAUNCH_LEGACY_MATRIX"
+}

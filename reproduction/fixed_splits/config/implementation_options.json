@@ -1,0 +1,92 @@
+{
+  "architecture": {
+    "branch_channels": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "fused_channels": [
+      64,
+      128,
+      256,
+      512
+    ],
+    "residual_block_convolutions": 2,
+    "convolution_kernel": [
+      3,
+      3
+    ],
+    "normalization_groups": 32,
+    "activation": "SiLU",
+    "dropout": 0,
+    "bottleneck_attention_heads": 8,
+    "attention_window": [
+      8,
+      8
+    ],
+    "bottleneck_normalization_groups": 1,
+    "decoder_upsampling": "bilinear",
+    "align_corners": false,
+    "film_time_dimensions": 6,
+    "film_hidden_width": "max(32,C/2)",
+    "film_output_initialization": "zero"
+  },
+  "smooth_innovation": {
+    "km_per_degree": 111.32,
+    "zonal_factor": "cos(mean_latitude)",
+    "gaussian_filter_kernel": "normalized discrete kernel",
+    "truncate_sigma": 4,
+    "outside_padding": 0,
+    "valid_normalized_smoothed_count_threshold": 1e-06,
+    "support_recovery": "multiply normalized smoothed counts by the product of the sums of the two unnormalized discrete one-dimensional kernels, restoring a peak-one Gaussian weight sum",
+    "single15_observation_channels": [
+      "sparse innovation",
+      "observation-location mask",
+      "distance",
+      "15 km smoothed innovation"
+    ]
+  },
+  "terrain": {
+    "index_radius_grid_cells": 5,
+    "circular_template_node_count": 81,
+    "boundary_mode": "nearest",
+    "aspect_zero_when_gradient_norm_below": 1e-08
+  },
+  "time_encoding": {
+    "year_period_days": 365.2425,
+    "day_period_hours": 24,
+    "day_of_year_starts_at": 1
+  },
+  "rtma": {
+    "archive": "noaa-rtma-pds",
+    "file_template": "rtma2p5.YYYYMMDD/rtma2p5.tHHz.2dvaranl_ndfd.grb2_wexp",
+    "variable": "2 m air temperature analysis",
+    "interpolation": "bilinear in native Lambert projection",
+    "extrapolation": false,
+    "elevation_correction": false
+  },
+  "land_mask": {
+    "source": "Natural Earth 1:50m land polygons",
+    "dataset": "ne_50m_land",
+    "criterion": "target-grid center is inside the polygon",
+    "land_cell_count": 346174
+  },
+  "training": {
+    "precision": "BF16",
+    "stage2_loss_reduction": "normalize each loss by valid record counts across batches and processes"
+  },
+  "response_diagnostics": {
+    "neural_precision": "FP32",
+    "TF32": false
+  },
+  "observation_error": {
+    "matrix": "R = sigma_o^2 I",
+    "sigma_o_unit": "K",
+    "equal_variances_across_input_stations": true,
+    "cross_station_error_covariance": 0,
+    "background_observation_error_covariance": 0,
+    "selected_sigma_o": 1.5,
+    "interpretation": "effective observation-error standard deviation parameter, not a directly identified instrument measurement-error standard deviation"
+  }
+}

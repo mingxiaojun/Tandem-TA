@@ -1,0 +1,10 @@
+{
+  "project_root": "../../../tandem_data/project",
+  "rtma_root": "../../../tandem_data/RTMA",
+  "workspace_assets": "../../../tandem_data/workspace_assets",
+  "snotel_evaluation_assets": "../../../tandem_data/snotel_single15",
+  "nosmooth_evaluation_assets": "../../../tandem_data/nosmooth_evaluation",
+  "figure_inputs": "../../../tandem_data/figure_inputs",
+  "work_root": "../work/research",
+  "path_map": {}
+}

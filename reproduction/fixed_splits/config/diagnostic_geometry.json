@@ -1,0 +1,156 @@
+{
+  "coordinate_convention": "longitude is signed east-positive; latitude north-positive",
+  "earth_radius_km": 6371.0088,
+  "figure7": {
+    "source_name": "MCCALL AP",
+    "latitude": 44.8942,
+    "longitude": -116.0997,
+    "low_barrier_initial_bearing_degrees": 173.910696,
+    "high_barrier_initial_bearing_degrees": 189.894109,
+    "great_circle_sampling_km": 1,
+    "end_distance_km": 60,
+    "response_receptor_nominal_distances_km": [
+      24,
+      36,
+      48,
+      54
+    ],
+    "response_sampling": "nearest target-grid node",
+    "displayed_profiles": "bilinear interpolation",
+    "time_selection": {
+      "period_utc": [
+        "2025-07",
+        "2026-03"
+      ],
+      "utc_hours": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "stratum": "calendar month and UTC hour",
+      "first_anchor_day": 8,
+      "second_anchor_day": 23,
+      "first_choice": "eligible record nearest day 8 within the stratum",
+      "second_choice": "eligible record nearest day 23 among records at least 7 days from the first",
+      "tie_rule": "earlier UTC time",
+      "minimum_separation_days": 7,
+      "common_qualified_times": 72,
+      "selection_prespecified": true
+    }
+  },
+  "figure8": {
+    "selection_role": "illustrative existing cases, not an objectively identified cold-pool or foehn event sample",
+    "selection_rule": "Within +/-7 days at the same UTC, require reference station in the input pool and corrected-background innovation of the specified sign; choose closest day, earlier day on a tie.",
+    "path_sampling": "201 points linearly spaced in latitude and longitude between fixed endpoints",
+    "nominal_distance_axis_km": [
+      0,
+      40
+    ],
+    "cases": [
+      {
+        "station": "BISHOP AP",
+        "selection_center_utc": "2026-02-19T18:00:00Z",
+        "selected_utc": "2026-02-18T18:00:00Z",
+        "corrected_background_innovation_sign": "negative",
+        "source_lat_lon": [
+          37.3711,
+          -118.3589
+        ],
+        "path1_endpoint_lat_lon": [
+          37.039093,
+          -118.17951
+        ],
+        "path2_endpoint_lat_lon": [
+          37.644668,
+          -118.054811
+        ]
+      },
+      {
+        "station": "BAKER 5 W",
+        "selection_center_utc": "2025-07-02T00:00:00Z",
+        "selected_utc": "2025-07-01T00:00:00Z",
+        "corrected_background_innovation_sign": "positive",
+        "source_lat_lon": [
+          39.0117,
+          -114.2089
+        ],
+        "path1_endpoint_lat_lon": [
+          38.798026,
+          -113.831812
+        ],
+        "path2_endpoint_lat_lon": [
+          38.714241,
+          -114.472021
+        ]
+      }
+    ]
+  },
+  "multisource_diagnostics": {
+    "fixed_sources_by_relief_m": {
+      "[0,100)": [
+        "USW00023258",
+        "USW00023061",
+        "USW00023110",
+        "USW00000174",
+        "USW00023129",
+        "USW00023232",
+        "USW00023206",
+        "USW00023208"
+      ],
+      "[100,600)": [
+        "USW00000446",
+        "USI0000K74V",
+        "USW00024029",
+        "USW00023050",
+        "USW00023183",
+        "USW00000119",
+        "USW00023162",
+        "USW00023169"
+      ],
+      "[600,infinity)": [
+        "USW00024021",
+        "USI0000KJTC",
+        "USW00024119",
+        "USW00000160",
+        "USW00000452",
+        "USW00023066",
+        "USW00003195",
+        "USW00004135"
+      ]
+    },
+    "preselected_count": 24,
+    "supported_count": 23,
+    "source_without_eligible_pairs": "USW00023208",
+    "matching_tie_order": [
+      "low_barrier_receptor_flat_grid_index",
+      "high_barrier_receptor_flat_grid_index"
+    ],
+    "bootstrap_seed": 20261014,
+    "random_number_order": [
+      "time_blocks",
+      "source_counts"
+    ],
+    "time_replicates": 5000,
+    "source_replicates": 5000,
+    "bootstrap_source_population_count": 24,
+    "time_selection": {
+      "period_utc": [
+        "2025-07",
+        "2026-06"
+      ],
+      "utc_hours": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "first_anchor_day": 8,
+      "second_anchor_day": 23,
+      "minimum_separation_days": 7,
+      "tie_rule": "earlier UTC time",
+      "same_per_stratum_rule_as": "figure7.time_selection",
+      "preselected_times_per_source": 96
+    }
+  }
+}

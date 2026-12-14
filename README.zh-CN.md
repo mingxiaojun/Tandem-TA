@@ -1,6 +1,6 @@
-# Tandem-TA：GitHub待上传代码
+# Tandem-TA 论文代码
 
-这个目录是独立整理的论文代码仓库。原项目、原数据和原结果均保留；当前没有创建远端仓库或执行上传。
+论文代码已在 [GitHub](https://github.com/mingxiaojun/Tandem-TA) 公开。论文对应的代码版本为 [提交 `dcd5a50`](https://github.com/mingxiaojun/Tandem-TA/tree/dcd5a5075d8ec252d4fcbbf47cb622e61fa1e16c)。
 
 ## 先检查代码包
 
@@ -41,10 +41,8 @@ python tools/tandem_ta.py configure --paths configs/paths.local.json
 
 历史分析脚本的目录约定和来源核验较严格。`tools/research_plan.py`可列出入口、生成路径迁移计划和独立工作副本，但不会替你准备全部外部资料或跳过身份校验。Direct-DL重训保留原历史收据门槛；这部分外部资料已在文档中说明。
 
-## 上传边界
+## 公开范围与许可
 
-只上传这个 `Tandem-TA` 子目录。上一级的 `validation/`包含本地检查和原路径审计，不属于公开仓库。整理包中的ZIP也只包含本子目录。
+仓库公开了模型实现、固定站点划分和评估脚本。各项实验所需的外部输入见[复现说明](docs/paper_reproduction.md)。
 
-本地已初始化Git并暂存文件，没有提交、远端或上传。如果所在磁盘不记录所有者信息，Git可能提示 `dubious ownership`。可对单次命令使用 `git -c safe.directory=<本仓库绝对路径> status`；不必为此放开所有目录。本次核验只对当前新仓库使用该参数，没有修改全局Git配置。
-
-暂未指定项目许可证，未编造论文DOI、作者信息或仓库地址。实际公开前由作者确认许可证和第三方声明，并落实要开放的数据、权重或复现资产入口。正式仓库建立后，再将论文中的复现包引用更新为真实地址及对应版本。
+本项目尚未授予统一的代码许可。许可状态及第三方权利说明见 [LICENSE_STATUS.md](LICENSE_STATUS.md) 和 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

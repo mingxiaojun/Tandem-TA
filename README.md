@@ -4,7 +4,7 @@ Research code for **A Two-Stage Deep Learning Framework for Surface Air Temperat
 
 Tandem-TA learns forecast-background correction and observation updating in two stages. Single15 is the main configuration; FiveScale is the companion scale comparison. This repository collects the result-matched frozen implementations, station splits, diagnostic geometry, evaluation programs, and figure source code used in the manuscript.
 
-This is a locally prepared source release. It has not been uploaded to GitHub and has no assigned public URL or DOI. The authors have not yet selected a code license. See [LICENSE_STATUS.md](LICENSE_STATUS.md).
+The manuscript code is publicly available at [mingxiaojun/Tandem-TA](https://github.com/mingxiaojun/Tandem-TA). The version used in the paper is [commit `dcd5a50`](https://github.com/mingxiaojun/Tandem-TA/tree/dcd5a5075d8ec252d4fcbbf47cb622e61fa1e16c).
 
 ## Start here
 
@@ -65,6 +65,8 @@ Read [the paper-to-code index](docs/paper_reproduction.md), [external data and a
 
 `provenance/source_inventory.json` records original file hashes and source-relative paths. Historical path prefixes inside frozen code and manifests are retained as relocation/provenance identifiers, not recommended local defaults. Current scientific claims are defined by the manuscript and supplement; internal labels such as `A_eq` in historical control code are not additional methods claimed in the paper.
 
-## Publication preparation
+## Availability and licensing
 
-Before making this source public, the authors should confirm the license and third-party permissions, provide actual links for any externally released weights/assets, and replace the manuscript's generic reproducibility-package reference with the final repository/release identifier. No repository address, authorship, public weight download, or publication DOI has been invented here.
+The repository includes the model implementation, fixed station splits, and evaluation scripts. Raw meteorological data, trained weights, and full gridded fields are excluded. See [the reproduction guide](docs/paper_reproduction.md) for the external inputs required for each experiment.
+
+No project-wide code license has been granted. See [LICENSE_STATUS.md](LICENSE_STATUS.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for details.
